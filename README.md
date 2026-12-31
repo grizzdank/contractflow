@@ -37,7 +37,7 @@ ContractFlo tackles the challenge of inconsistent contract handling and the risk
 
 ```sh
 # Clone the repository
-git clone https://github.com/yourusername/contractflow.git
+git clone https://github.com/grizzdank/contractflow.git
 
 # Navigate to the project directory
 cd contractflow
